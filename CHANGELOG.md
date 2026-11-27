@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-02)
+## Unreleased (2026-11-27)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`d0c06b4`](https://github.com/stdlib-js/stdlib/commit/d0c06b4c996b06c373eba8450b0e5d1f888c507a) - **bench:** update value generation to avoid overflow [(#16895)](https://github.com/stdlib-js/stdlib/pull/16895) _(by Philipp Burckhardt, Athan Reines)_
 -   [`40e70bd`](https://github.com/stdlib-js/stdlib/commit/40e70bded21ba149de91c11f258db705af69cc23) - **docs:** update related packages sections [(#15115)](https://github.com/stdlib-js/stdlib/pull/15115) _(by stdlib-bot)_
 -   [`1428ba4`](https://github.com/stdlib-js/stdlib/commit/1428ba4e084c92135e0fe4d2568e7180de91731e) - **docs:** update related packages sections [(#13158)](https://github.com/stdlib-js/stdlib/pull/13158) _(by stdlib-bot)_
 -   [`00885d3`](https://github.com/stdlib-js/stdlib/commit/00885d3e6afd8118ce2b6e5f7a1c544d5b6d4ffb) - **bench:** refactor to use string interpolation in `array` [(#11411)](https://github.com/stdlib-js/stdlib/pull/11411) _(by Karan Anand, Athan Reines)_
@@ -26,10 +27,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
+-   Philipp Burckhardt
 
 </section>
 
